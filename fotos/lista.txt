@@ -47,3 +47,15 @@ cand-letrero-1 https://unsplash.com/photos/GxpYZStlR4g/download?force=true&w=140
 cand-letrero-2 https://unsplash.com/photos/TQBbthbWATE/download?force=true&w=1400
 cand-letrero-3 https://unsplash.com/photos/XSJ4moDFf9M/download?force=true&w=1400
 cand-letrero-4 https://unsplash.com/photos/YxWSZhJDX3E/download?force=true&w=1400
+cand-llaves-a https://images.pexels.com/photos/29094497/pexels-photo-29094497.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-llaves-b https://images.pexels.com/photos/7599735/pexels-photo-7599735.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-llaves-c https://images.pexels.com/photos/7578984/pexels-photo-7578984.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-llaves-d https://images.pexels.com/photos/7768228/pexels-photo-7768228.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-numero-a https://images.pexels.com/photos/9011378/pexels-photo-9011378.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-numero-b https://images.pexels.com/photos/5504162/pexels-photo-5504162.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-numero-c https://images.pexels.com/photos/18355409/pexels-photo-18355409.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-numero-d https://images.pexels.com/photos/14356384/pexels-photo-14356384.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-letrero-a https://images.pexels.com/photos/5410141/pexels-photo-5410141.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-letrero-b https://images.pexels.com/photos/6076229/pexels-photo-6076229.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-letrero-c https://images.pexels.com/photos/7434605/pexels-photo-7434605.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-letrero-d https://images.pexels.com/photos/12384837/pexels-photo-12384837.jpeg?auto=compress&cs=tinysrgb&w=1400
