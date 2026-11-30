@@ -36,3 +36,14 @@ cand-firma-3 https://images.pexels.com/photos/9870144/pexels-photo-9870144.jpeg?
 pasaporte-boletos-laptop https://images.pexels.com/photos/7310015/pexels-photo-7310015.jpeg?auto=compress&cs=tinysrgb&w=1400
 cand-ext-2 https://images.pexels.com/photos/5940721/pexels-photo-5940721.jpeg?auto=compress&cs=tinysrgb&w=1400
 cand-ext-3 https://images.pexels.com/photos/7681505/pexels-photo-7681505.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-numero-1 https://unsplash.com/photos/3eLWbag4MOE/download?force=true&w=1400
+cand-numero-2 https://unsplash.com/photos/XWfzpgeGrHo/download?force=true&w=1400
+cand-numero-3 https://unsplash.com/photos/du5GwpZ3eBA/download?force=true&w=1400
+cand-numero-4 https://unsplash.com/photos/O1qdrvGneJo/download?force=true&w=1400
+cand-llaves-1 https://unsplash.com/photos/Ebj87ehFNNU/download?force=true&w=1400
+cand-llaves-2 https://unsplash.com/photos/3HfGnyPfWqQ/download?force=true&w=1400
+cand-llaves-3 https://unsplash.com/photos/5bZm-oRqhp8/download?force=true&w=1400
+cand-letrero-1 https://unsplash.com/photos/GxpYZStlR4g/download?force=true&w=1400
+cand-letrero-2 https://unsplash.com/photos/TQBbthbWATE/download?force=true&w=1400
+cand-letrero-3 https://unsplash.com/photos/XSJ4moDFf9M/download?force=true&w=1400
+cand-letrero-4 https://unsplash.com/photos/YxWSZhJDX3E/download?force=true&w=1400
