@@ -65,3 +65,15 @@ cand-pluma-3 https://unsplash.com/photos/DFSa7IaWcz4/download?force=true&w=1400
 cand-burger-1 https://unsplash.com/photos/TSVMPNrMuek/download?force=true&w=1400
 cand-burger-2 https://unsplash.com/photos/buMY3xE3NyQ/download?force=true&w=1400
 cand-sobre-1 https://unsplash.com/photos/oqATjvtXBfA/download?force=true&w=1400
+cand-pluma-a https://images.pexels.com/photos/8730982/pexels-photo-8730982.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-pluma-b https://images.pexels.com/photos/261621/pexels-photo-261621.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-pluma-c https://images.pexels.com/photos/48148/pexels-photo-48148.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-pluma-d https://images.pexels.com/photos/955393/pexels-photo-955393.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-sobre-a https://images.pexels.com/photos/1921957/pexels-photo-1921957.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-sobre-b https://images.pexels.com/photos/1906606/pexels-photo-1906606.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-sobre-c https://images.pexels.com/photos/10866601/pexels-photo-10866601.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-sobre-d https://images.pexels.com/photos/1768060/pexels-photo-1768060.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-burger-a https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-burger-b https://images.pexels.com/photos/2271099/pexels-photo-2271099.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-burger-c https://images.pexels.com/photos/1639565/pexels-photo-1639565.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-burger-d https://images.pexels.com/photos/12431639/pexels-photo-12431639.jpeg?auto=compress&cs=tinysrgb&w=1400
