@@ -59,3 +59,9 @@ cand-letrero-a https://images.pexels.com/photos/5410141/pexels-photo-5410141.jpe
 cand-letrero-b https://images.pexels.com/photos/6076229/pexels-photo-6076229.jpeg?auto=compress&cs=tinysrgb&w=1400
 cand-letrero-c https://images.pexels.com/photos/7434605/pexels-photo-7434605.jpeg?auto=compress&cs=tinysrgb&w=1400
 cand-letrero-d https://images.pexels.com/photos/12384837/pexels-photo-12384837.jpeg?auto=compress&cs=tinysrgb&w=1400
+cand-pluma-1 https://unsplash.com/photos/t45rX4UfnEM/download?force=true&w=1400
+cand-pluma-2 https://unsplash.com/photos/rtK5erPLL-4/download?force=true&w=1400
+cand-pluma-3 https://unsplash.com/photos/DFSa7IaWcz4/download?force=true&w=1400
+cand-burger-1 https://unsplash.com/photos/TSVMPNrMuek/download?force=true&w=1400
+cand-burger-2 https://unsplash.com/photos/buMY3xE3NyQ/download?force=true&w=1400
+cand-sobre-1 https://unsplash.com/photos/oqATjvtXBfA/download?force=true&w=1400
